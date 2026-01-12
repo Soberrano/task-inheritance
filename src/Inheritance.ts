@@ -40,7 +40,8 @@ export class Student extends Person {
     readonly _phone: string;
 
     constructor(data: IStudentData) {
-        super(data), (this._phone = data.phone);
+        super(data);
+        this._phone = data.phone;
     }
 
     getData(): IStudentData {
